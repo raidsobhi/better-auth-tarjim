@@ -1,6 +1,6 @@
 {
-  "betterAuthVersion": "1.7.27",
-  "count": 262,
+  "betterAuthVersion": "1.7.29",
+  "count": 264,
   "codes": [
     {
       "code": "ACCESS_DENIED",
@@ -213,6 +213,11 @@
       "message": "Failed to delete anonymous user sessions"
     },
     {
+      "code": "FAILED_TO_DELETE_USER",
+      "group": "base",
+      "message": "Failed to delete user"
+    },
+    {
       "code": "FAILED_TO_FETCH_PLANS",
       "group": "stripe",
       "message": "Failed to fetch plans"
@@ -406,6 +411,11 @@
       "code": "INVALID_RESOURCE",
       "group": "organization",
       "message": "The provided permission includes an invalid resource"
+    },
+    {
+      "code": "INVALID_ROLE_NAME",
+      "group": "organization",
+      "message": "Role name is invalid"
     },
     {
       "code": "INVALID_ROLE_TYPE",
